@@ -21,7 +21,6 @@ import {
   Compass,
   ShieldCheck,
 } from 'lucide-react';
-import { SynoraLogo } from './components/SynoraLogo';
 import { SynoraCursor } from './components/SynoraCursor';
 import { LoadingScreen } from './components/LoadingScreen';
 import { AmbientBackdrop } from './components/AmbientBackdrop';
@@ -322,12 +321,13 @@ export default function App() {
           <button
             type="button"
             onClick={() => handleNavigate('home')}
-            className="flex items-center gap-2.5 text-left cursor-pointer min-w-0"
+            className="flex items-center text-left cursor-pointer min-w-0"
           >
-            <SynoraLogo size={36} className="shrink-0" />
-            {!compact && (
+            {compact ? (
+              <span className="synora-brand-text text-2xl leading-none pr-1">S</span>
+            ) : (
               <div className="min-w-0">
-                <p className="synora-brand-text text-xl leading-none pr-1">
+                <p className="synora-brand-text text-2xl leading-none pr-1">
                   SYNORA
                 </p>
                 <p className="text-[10px] italic text-[#7B8798] truncate mt-1">

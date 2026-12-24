@@ -1,6 +1,5 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Users, BookOpen, FileText } from 'lucide-react';
-import { SynoraLogo } from '../components/SynoraLogo';
 import { AmbientBackdrop } from '../components/AmbientBackdrop';
 
 interface WelcomePageProps {
@@ -109,15 +108,12 @@ export function WelcomePage({ onEnter, onStartNew }: WelcomePageProps) {
               src={HERO_IMG}
               alt="Bright pastel scientific research workspace"
               referrerPolicy="no-referrer"
-              className="absolute inset-0 w-full h-full object-cover opacity-55 mix-blend-multiply"
+              className="absolute inset-0 w-full h-full object-cover opacity-90"
               onError={(e) => {
                 (e.currentTarget as HTMLImageElement).style.display = 'none';
               }}
             />
-            <div className="absolute inset-0 bg-gradient-to-tr from-[#EEE9FF]/55 via-transparent to-[#E8F0FF]/55 pointer-events-none" />
-            <div className="relative z-10 p-5 rounded-[30px] bg-[#FFFFFF]/70 backdrop-blur-md border border-[#FFFFFF]/80 shadow-[0_14px_34px_-12px_rgba(100,141,229,0.3)]">
-              <SynoraLogo size={116} animated />
-            </div>
+            <div className="absolute inset-0 bg-gradient-to-tr from-[#EEE9FF]/25 via-transparent to-[#E8F0FF]/20 pointer-events-none" />
           </motion.div>
         </div>
 

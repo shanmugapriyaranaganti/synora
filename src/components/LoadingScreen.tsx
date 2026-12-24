@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import { SynoraLogo } from './SynoraLogo';
 
 const MESSAGES = [
   'Preparing your research workspace...',
@@ -46,10 +45,7 @@ export function LoadingScreen({ visible }: LoadingScreenProps) {
       aria-live="polite"
     >
       <div className="flex flex-col items-center text-center max-w-sm w-full">
-        <div className="mb-6">
-          <SynoraLogo size={88} animated />
-        </div>
-        <h1 className="synora-brand-text text-4xl pr-1">
+        <h1 className="synora-brand-text text-5xl pr-1">
           SYNORA
         </h1>
         <p className="mt-1.5 text-sm font-medium italic text-[#627084]">
